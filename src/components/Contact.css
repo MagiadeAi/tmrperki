@@ -1,0 +1,52 @@
+.contact {
+    padding-top: var(--spacing-2xl);
+    padding-bottom: var(--spacing-lg);
+    margin-top: var(--spacing-2xl);
+    border-top: 1px solid var(--color-accent);
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.contact-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--color-text-muted);
+}
+
+.contact-link {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    transition: color var(--transition-fast);
+    color: var(--color-text);
+    width: fit-content;
+}
+
+.contact-link:hover {
+    color: var(--color-text-muted);
+}
+
+.contact-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    font-weight: 300;
+}
+
+@media (max-width: 768px) {
+    .contact-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+}

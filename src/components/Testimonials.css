@@ -1,0 +1,68 @@
+.testimonials-section {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-xl);
+}
+
+.testimonials-title {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+}
+
+.testimonial-card {
+    background-color: #050505;
+    /* Solid dark */
+    border: 1px solid var(--color-accent);
+    padding: var(--spacing-lg);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-text-muted);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 51, 51, 0.05);
+    /* Gentle glow */
+}
+
+.testimonial-text {
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--color-text);
+    font-style: italic;
+}
+
+.testimonial-author-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.testimonial-author {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-accent-red);
+    /* The new red accent */
+    letter-spacing: 0.02em;
+}
+
+.testimonial-role {
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
